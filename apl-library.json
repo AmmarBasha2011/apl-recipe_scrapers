@@ -1,0 +1,20 @@
+{
+  "name": "recipe_scrapers",
+  "package": "recipe_scrapers",
+  "version": "1.0.0",
+  "title": "مكتبة recipe_scrapers — مكتبة recipe_scrapers للغة APL للغة APL",
+  "description": "مكتبة recipe_scrapers للغة APL. كلمات عربية للغة APL تلف حزمة recipe_scrapers.",
+  "entry": "recipe_scrapers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "recipe_scrapers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "recipe_scrapers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-recipe_scrapers"
+}
