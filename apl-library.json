@@ -3,7 +3,7 @@
  "package": "recipe_scrapers",
  "version": "1.0.0",
  "title": "مكتبة recipe_scrapers للغة APL",
- "description": "مكتبة recipe_scrapers للغة APL. كلمات عربية للغة APL تلف حزمة recipe_scrapers.",
+ "description": "استخراج وصفات الطعام من المواقع بأسماء عربية: المكوّنات وأوقات الطهي.",
  "entry": "recipe_scrapers_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
