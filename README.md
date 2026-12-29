@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة recipe_scrapers للغة APL
 
 مكتبة recipe_scrapers للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `recipe_scrapers`.
